@@ -2426,3 +2426,17 @@ Entry template:
 - Action taken: no action (mechanical watch — never trades).
 - Prediction: re-checked daily; a confirmed break = daily close beyond a trigger by >=0.5%.
 - Review (filled in later): _pending_.
+
+### 2026-12-03 — BTCEUR
+- Market snapshot: automated daily watch (confirmed close). price ~€48,821. Regime BEAR (200d MA €62,523). EMA 21/55 bear (56,629/62,109). Donchian 20d-high €61,955. Two-stage exit tight8 €54,271/wide10 €54,271. Triggers: down €51,000, up €57,500.
+- Recommendation/reasoning: SHORT candidate — confirmed downside break (review, never auto-trade). Mechanical daily watch (GitHub Actions); the human/Claude layer makes the actual call on a confirmed break.
+- Action taken: no action (mechanical watch — never trades).
+- Prediction: re-checked daily; a confirmed break = daily close beyond a trigger by >=0.5%.
+- Review (filled in later): _pending_.
+
+### 2026-12-03 — ETHEUR
+- Market snapshot: automated daily watch (confirmed close). price ~€1,490. Regime BEAR (200d MA €1,834). EMA 21/55 bear (1,602/1,799). Donchian 20d-high €1,750. Two-stage exit tight8 €1,505/wide10 €1,505. Triggers: down €1,400, up €1,550.
+- Recommendation/reasoning: FLAT — no confirmed break. Mechanical daily watch (GitHub Actions); the human/Claude layer makes the actual call on a confirmed break.
+- Action taken: no action (mechanical watch — never trades).
+- Prediction: re-checked daily; a confirmed break = daily close beyond a trigger by >=0.5%.
+- Review (filled in later): _pending_.
